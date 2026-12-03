@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Қазтуған толғауы – 7-сынып</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: жыраудың салмақты үні, әдіскердің нақтылығы — байқау деңгейіндегі сабақ кешені.
+   IDEA: жайлау мен Еділ бойы — жасыл дала, алтын күн, көк өзен; жырау толғауы дала кітабындай ашылады.
+   PICTURE: Еділ жағасындағы көш пен киіз үй, жырау қобызымен — бас бөлімде; тақырыптық суреттер галереясы.
+   COLOUR and TYPE: жайлау жасылы, алтын екпін, ақ панельдер; Unbounded + Montserrat.
+   LAYOUT: баннер, бөлім сілтемелері, теория, үш тапсырма, талдағыш, ойындар, зияткерлік алаң, ЕББҚ, рефлексия, үй тапсырмасы. */
+:root{color-scheme:light dark;--bg:light-dark(#11693f,#062a1a);--bg2:light-dark(#0b4d2e,#041d12);--ink:light-dark(#10291c,#e5f5ec);--card:light-dark(#ffffff,#0c3523);--soft:light-dark(#e8f6ee,#124430);--line:light-dark(#c4e2d0,#24603f);--gold:#f3c23a;--gold2:light-dark(#9a7200,#f3c23a);--muted:light-dark(#4c6a5a,#a6cbb6);--acc:light-dark(#11693f,#7fd9a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg) linear-gradient(180deg,var(--bg),var(--bg2)) fixed;color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Montserrat,sans-serif;line-height:1.12;text-wrap:balance;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,14px)}
+.scroll{overflow-x:auto}html{scroll-padding-top:76px;scroll-behavior:smooth}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:8em!important;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--muted);font-size:12px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7cc8f2"/><stop offset="1" stop-color="#d9f1fb"/></linearGradient>
+    <linearGradient id="sky2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f6a04d"/><stop offset=".6" stop-color="#f9d27a"/><stop offset="1" stop-color="#fdeebd"/></linearGradient>
+    <linearGradient id="hill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5fbf6e"/><stop offset="1" stop-color="#2f8a4a"/></linearGradient>
+    <linearGradient id="hill2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2f9a55"/><stop offset="1" stop-color="#155f34"/></linearGradient>
+    <linearGradient id="riv" x1="0" x2="1"><stop offset="0" stop-color="#4fa9e3"/><stop offset=".5" stop-color="#bfe6fb"/><stop offset="1" stop-color="#3d97d6"/></linearGradient>
+    <radialGradient id="sun" cx=".4" cy=".4"><stop offset="0" stop-color="#fff7d0"/><stop offset=".6" stop-color="#f3c23a"/><stop offset="1" stop-color="#d79b00"/></radialGradient>
+    <linearGradient id="yurt" x1="0" x2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset=".6" stop-color="#f1e6cf"/><stop offset="1" stop-color="#cdbb98"/></linearGradient>
+    <g id="camel"><path d="M0 0q4-14 14-10q6-12 14-2q8-6 10 2l6-6q6 0 4 6l-6 10v18h-4v-14h-18v14h-4v-16q-8-2-12-4z"/></g>
+    <g id="yt"><path d="M-46 0v-34q46-34 92 0v34z" fill="url(#yurt)"/><path d="M-46-34q46-34 92 0" fill="none" stroke="#b6332e" stroke-width="5"/><path d="M-12 0v-24h24v24z" fill="#b6332e"/><path d="M-10-22h20M-10-14h20" stroke="#f3c23a" stroke-width="2"/><path d="M8-34q20-14 38 0v34h-14z" fill="#000" opacity=".08"/></g>
+  </defs>
+</svg>
+
+<style>
+.hero{color:#fff;padding:clamp(24px,4vw,52px) 0 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(18px,3vw,40px);align-items:center}
+.badge{display:inline-flex;flex-wrap:wrap;gap:6px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:600}
+.badge b{color:var(--gold)}
+.contest{margin:0 0 18px}
+.contest .lbl{display:inline-block;font-weight:600;font-size:15px;color:#cdeedb;border-bottom:2px solid var(--gold);padding-bottom:4px}
+.ctitle{font-family:Unbounded,sans-serif;font-weight:900;font-size:clamp(44px,8vw,100px);line-height:.98;margin:12px 0 14px;background:linear-gradient(100deg,#fff2b3 0%,#f3c23a 35%,#fffbe6 50%,#f3c23a 65%,#d79b00 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 rgba(0,40,20,.55)) drop-shadow(0 10px 22px rgba(0,0,0,.35));animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%,100%{background-position:0 0}50%{background-position:100% 0}}
+.cstage{display:inline-flex;flex-wrap:wrap;align-items:center;gap:12px;font-family:Unbounded,sans-serif;font-weight:700;font-size:clamp(20px,3.2vw,36px);line-height:1.15;color:#fff;background:rgba(2,35,18,.45);border:2px solid var(--gold);border-radius:18px;padding:12px 18px;text-shadow:0 3px 0 rgba(0,0,0,.3)}
+.cstage span{background:var(--gold);color:#10291c;border-radius:12px;padding:4px 12px;font-size:.62em;text-shadow:none}
+.hero h1{font-size:clamp(24px,3vw,36px);margin:8px 0 14px}
+.hero h1 small{display:block;font-family:Montserrat,sans-serif;font-size:.5em;font-weight:500;color:#cdeedb;margin-top:10px}
+.stage{font-size:18px;font-weight:600;color:var(--gold);margin:0 0 16px}
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:clamp(22px,3vw,40px)}
+.who div{background:rgba(2,35,18,.35);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 14px}
+.who small{display:block;color:#b8e6cb;font-size:13px}.who strong{font-size:15px}
+.scene{position:relative;aspect-ratio:1.3/1;border-radius:26px 26px 0 0;overflow:hidden;align-self:end;box-shadow:0 -10px 40px rgba(0,0,0,.25)}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.kosh{animation:walk 24s ease-in-out infinite alternate}
+@keyframes walk{from{transform:translateX(-24px)}to{transform:translateX(24px)}}
+.cloud{animation:drift 40s linear infinite}.c2{animation-duration:55s;animation-delay:-20s}
+@keyframes drift{from{transform:translateX(-140px)}to{transform:translateX(560px)}}
+.birds{animation:fly 22s linear infinite}
+@keyframes fly{0%{transform:translate(-80px,150px)}50%{transform:translate(260px,90px)}100%{transform:translate(600px,40px)}}
+.flow{stroke-dasharray:36 28;animation:flow 3s linear infinite}.f2{stroke-dasharray:22 40;animation-duration:4.5s}
+@keyframes flow{to{stroke-dashoffset:-128}}
+.glow{transform-box:fill-box;transform-origin:center;animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.18);opacity:.55}}
+.grass path{transform-box:fill-box;transform-origin:bottom;animation:sway 3s ease-in-out infinite alternate}
+@keyframes sway{from{transform:skewX(-6deg)}to{transform:skewX(6deg)}}
+.smoke circle{animation:rise 4s ease-in infinite;transform-box:fill-box}
+.smoke circle:nth-child(2){animation-delay:-1.3s}.smoke circle:nth-child(3){animation-delay:-2.6s}
+@keyframes rise{0%{transform:translateY(20px);opacity:0}30%{opacity:.8}100%{transform:translateY(-40px) scale(1.8);opacity:0}}
+.fire{transform-box:fill-box;transform-origin:bottom;animation:flick .5s ease-in-out infinite alternate}
+@keyframes flick{from{transform:scaleY(.85) skewX(-4deg)}to{transform:scaleY(1.12) skewX(4deg)}}
+.tw{animation:tw 2.4s ease-in-out infinite}.tw:nth-child(2n){animation-delay:-1.2s}
+@keyframes tw{50%{opacity:.15}}
+.walk2{animation:walk 9s ease-in-out infinite alternate}
+.bow{transform-box:fill-box;transform-origin:left center;animation:bow 1.4s ease-in-out infinite alternate}
+@keyframes bow{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+.oyu{height:34px;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='34'%3E%3Cpath d='M0 34c10 0 14-8 14-15s-6-11-11-8-3 9 2 9M68 34c-10 0-14-8-14-15s6-11 11-8 3 9-2 9M34 4c-7 0-11 6-11 12s5 9 11 18c6-9 11-12 11-18S41 4 34 4z' fill='none' stroke='%230b4d2e' stroke-width='3.2'/%3E%3C/svg%3E") repeat-x center/68px 34px}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr}.who{grid-template-columns:1fr}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="contest">
+        <div class="ctitle">«Бабалар<br>аманаты»</div>
+        <div class="cstage"><span>3-кезең</span>«Бабалар аманаты – сабақта»</div>
+      </div>
+      <h1>Қазтуғанның «Қонысымен қоштасуы» толғауы<small>Қазақ әдебиеті · 7-сынып · Сабақтың әдістемелік кешені</small></h1>
+      <div class="who">
+        <div><small>Пән мұғалімі</small><strong>Байдуллаева Ақжарқын</strong></div>
+        <div><small>Мектеп</small><strong>№152 мектеп-гимназия</strong></div>
+        <div><small>Оқу мақсаты</small><strong>7.2.3.1 · 7.2.2.1</strong></div>
+        <div><small>Құндылық</small><strong>Туған жерге сүйіспеншілік</strong></div>
+      </div>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <svg viewBox="0 0 520 400" preserveAspectRatio="xMidYMid slice">
+        <rect width="520" height="400" fill="url(#sky2)"/>
+        <circle class="glow" cx="400" cy="120" r="80" fill="#fff3c0" opacity=".35"/><circle cx="400" cy="120" r="46" fill="url(#sun)"/>
+        <g class="cloud" fill="#fff" opacity=".85"><ellipse cx="80" cy="70" rx="46" ry="16"/><ellipse cx="104" cy="58" rx="28" ry="16"/><ellipse cx="62" cy="62" rx="20" ry="12"/></g>
+        <g class="cloud c2" fill="#fff" opacity=".7"><ellipse cx="250" cy="44" rx="36" ry="12"/><ellipse cx="268" cy="35" rx="20" ry="12"/></g>
+        <g class="birds" fill="none" stroke="#3b2a14" stroke-width="2.4" stroke-linecap="round"><path d="M0 0q7-7 14 0q7-7 14 0"/><path d="M34 14q5-5 10 0q5-5 10 0"/><path d="M18 30q5-5 10 0q5-5 10 0"/></g>
+        <path d="M0 220 Q90 150 190 190 T380 170 T520 176 V400 H0Z" fill="url(#hill)"/>
+        <path d="M0 250 Q130 205 260 236 T520 226 V400 H0Z" fill="url(#hill2)"/>
+        <g class="kosh" fill="#0b3a22"><use href="#camel" transform="translate(190 216)"/><use href="#camel" transform="translate(240 220)"/><use href="#camel" transform="translate(290 217)"/><path d="M186 228h120" stroke="#0b3a22" stroke-width="1.5"/></g>
+        <use href="#yt" transform="translate(90 268)"/>
+        <path d="M0 300 C100 276 180 316 270 298 S440 278 520 292 V332 C440 318 350 340 270 332 S100 314 0 336Z" fill="url(#riv)"/>
+        <path class="flow" d="M0 312h520" stroke="#fff" stroke-width="2.5" opacity=".8" stroke-linecap="round"/>
+        <path class="flow f2" d="M0 322h520" stroke="#e6f7ff" stroke-width="2" opacity=".6" stroke-linecap="round"/>
+        <g class="grass" fill="#0e5130"><path d="M20 340q4-22 8 0M34 340q6-26 10 0M150 338q4-20 8 0M330 336q5-24 9 0M470 338q4-22 8 0"/></g>
+        <g class="smoke" fill="#fff" opacity=".7"><circle cx="90" cy="228" r="5"/><circle cx="96" cy="216" r="7"/><circle cx="90" cy="202" r="9"/></g>
+        <path d="M0 334 C100 314 180 342 270 332 S440 318 520 330 V400 H0Z" fill="#0e5130"/>
+        <g transform="translate(410 330)"><path d="M0 0q-6-30 6-52q10 4 6 22q14-6 22 10q-12 4-16 20z" fill="#0b3a22"/><path d="M10-44l40-18" stroke="#6b3d1c" stroke-width="4" stroke-linecap="round"/><ellipse cx="52" cy="-62" rx="10" ry="6" fill="#8a5426"/></g>
+        <text x="30" y="372" fill="#d9f7e5" font-family="Unbounded,sans-serif" font-size="15" font-weight="700">Еділ бойы</text>
+      </svg>
+    </div>
+  </div>
+  <div class="oyu"></div>
+</header>
+
+<style>
+.nav{position:sticky;top:0;z-index:6;background:var(--bg2);border-bottom:1px solid rgba(255,255,255,.15)}
+.nav .wrap{display:flex;gap:4px;padding-block:8px;overflow-x:auto}
+.nav a{flex:none;color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:10px 12px;border-radius:10px;min-height:44px;display:flex;align-items:center}
+.nav a:hover{background:rgba(255,255,255,.12)}
+main{padding:clamp(20px,3vw,40px) 0 20px}
+.sec{background:var(--card);border-radius:22px;padding:clamp(16px,2.6vw,32px);margin-bottom:20px;box-shadow:0 10px 30px rgba(0,30,15,.25)}
+.sec>h2{font-size:clamp(21px,2.4vw,30px);margin-bottom:6px}
+.sub{color:var(--muted);margin:0 0 18px}
+h3{font-size:18px;margin:22px 0 10px;color:var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
+thead th{background:#11693f;color:#fff}
+.pts{white-space:nowrap;font-weight:700;color:var(--gold2)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:860px){.grid3{grid-template-columns:1fr}}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+.card{background:var(--soft);border-radius:16px;padding:16px}
+.card b.t{display:block;font-family:Unbounded,sans-serif;font-size:15px;margin-bottom:6px;color:var(--acc)}
+.box{background:var(--soft);border-left:5px solid var(--gold);border-radius:12px;padding:14px 16px;margin:12px 0}
+.box p{margin:6px 0}
+.fill td:last-child{height:48px;width:45%}
+.desc{font-size:14px;color:var(--muted);margin:10px 0 0}
+.note{font-size:14px;color:var(--muted)}
+.btn{min-height:44px;border:2px solid var(--acc);background:transparent;border-radius:12px;padding:8px 16px;cursor:pointer;font-weight:700}
+.btn.go{background:#11693f;color:#fff;border-color:#11693f}
+.btn.gold{background:var(--gold);color:#10291c;border-color:var(--gold)}
+</style>
+<nav class="nav" aria-label="Бөлімдер"><div class="wrap">
+<a href="#pasport">Паспорт</a><a href="#teoria">Теория</a><a href="#suret">Суреттер</a><a href="#tapsyrma">3 тапсырма</a><a href="#taldagysh">Өлең талдағыш</a><a href="#oiyn">Ойындар</a><a href="#alan">Зияткерлік алаң</a><a href="#ebbk">ЕББҚ</a><a href="#reflexia">Рефлексия</a><a href="#uy">Үй тапсырмасы</a>
+</div></nav>
+
+<main><div class="wrap">
+
+<section class="sec" id="pasport"><h2>Сабақ паспорты</h2><p class="sub">Сабақ, оқу мақсаты және бағалау критерийлері</p>
+<div class="grid3">
+<div class="card"><b class="t">Оқу мақсаты</b>7.2.3.1 – көркемдік құралдардың қолданысын талдау.<br>7.2.2.1 – эпикалық, поэзиялық, драмалық шығармалардағы автор бейнесін анықтау.</div>
+<div class="card"><b class="t">Сабақтың мақсаты</b>Барлығы: толғаудан көркемдік құралдарды тауып, түрін анықтайды.<br>Көпшілігі: олардың идеяны ашудағы қызметін талдайды.<br>Кейбірі: автор бейнесін мәтіндік дәлелмен сипаттап, өлең құрылысымен байланыстырады.</div>
+<div class="card"><b class="t">Бағалау критерийлері</b>• Көркемдік құралдарды анықтайды.<br>• Олардың қызметін талдайды.<br>• Автор бейнесін анықтап, мәтіннен дәлел келтіреді.</div>
+</div>
+<div class="grid3" style="margin-top:14px">
+<div class="card"><b class="t">Құндылықтар</b>Туған жерге сүйіспеншілік, ұлттық мұраны құрметтеу, отансүйгіштік. «Бабалар аманаты» – туған жерді қастерлеу.</div>
+<div class="card"><b class="t">Тілдік мақсат</b>Пәндік лексика: толғау, жырау, эпитет, теңеу, метафора, кейіптеу, қайталау, қаратпа, буын, тармақ, ұйқас, автор бейнесі.</div>
+<div class="card"><b class="t">Пәнаралық байланыс</b>Тарих (Ноғайлы дәуірі, Қазақ хандығы), география (Еділ, Жайық), музыка (қобыз, толғау әуені), информатика (ЖИ құралдары).</div>
+</div></section>
+
+<section class="sec" id="teoria"><h2>Теория</h2><p class="sub">Тақырып пен оқу мақсатын толық меңгертуге арналған анықтамалар</p>
+<div class="grid2">
+<div><h3 style="margin-top:0">1. Жыраулар поэзиясы және толғау</h3>
+<p><b>Жырау</b> – ел билеушісінің ақылшысы, жорықтың жыршысы, халықтың көңіл күйін, заман шындығын жырға қосқан ойшыл ақын. Жыраулар өз толғауларын көбіне қобыз не домбыра сүйемелімен орындаған.</p>
+<p><b>Толғау</b> – өмір, заман, ел тағдыры туралы терең ойға құрылған, философиялық сарындағы жыр түрі. Толғауда жыраудың өз ойы мен сезімі тікелей айтылады.</p>
+<p><b>Толғаудың ерекшеліктері:</b> жыр өлшемі (7–8 буын); тармақтар саны тұрақсыз, ой ағыны біткенше жалғаса береді; ұйқасы көбіне жыр (шұбыртпалы) ұйқас; қайталау, қаратпа сөз, риторикалық сұрақ жиі қолданылады.</p></div>
+<div><h3 style="margin-top:0">2. Қазтуған жырау</h3>
+<p>Қазтуған Сүйінішұлы – Ноғайлы дәуірінің жорық жырауы, батыр. Халық оны <b>«Қарға бойлы Қазтуған»</b> атаған. Сүйініш мырзаның ұлы.</p>
+<p>Туып-өскен өлкесі – Еділ мен Жайық аралығы. Жырау туған қонысын өз еркімен емес, амалсыздан тастап, басқа өлкеге көшуге мәжбүр болған. Осы қоштасу сезімі толғаудың өзегіне айналған.</p>
+<div class="box"><p class="note" style="margin:0">Деректерде жыраудың өмір сүрген уақыты әртүрлі көрсетіледі: көп еңбекте XV ғасыр, кейбірінде XVII ғасыр деп беріледі. Сабақта оқулықтағы деректі негізге алыңыз.</p></div></div>
+</div>
+<h3>3. Толғаудың тақырыбы мен идеясы</h3>
+<div class="grid3">
+<div class="card"><b class="t">Тақырыбы</b>Туған жермен, ата қонысы Еділмен қоштасу.</div>
+<div class="card"><b class="t">Идеясы</b>Туған жерге деген шексіз сүйіспеншілік; оны амалсыздан тастап кетудің мұңы; ел мен жерге адалдық.</div>
+<div class="card"><b class="t">Көңіл күйі</b>Мұң мен сағыныш, сонымен қатар туған жерімен, өз ерлігімен мақтану қатар өріледі.</div>
+</div>
+<h3>4. Көркемдік құралдар және олардың қызметі</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Құрал</th><th>Анықтамасы</th><th>Толғаудағы қызметі</th></tr></thead><tbody id="tools"></tbody></table></div>
+<p class="desc">Әр құралға мысалды оқулықтағы толғау мәтінінен тауып, «Әдеби детектив» кестесіне жазыңыз.</p>
+<h3>5. Автор бейнесі</h3>
+<div class="grid2">
+<div><p><b>Автор бейнесі</b> – шығармадағы автордың өз тұлғасы, ойы, сезімі, көзқарасы арқылы көрінетін бейнесі. Лирикалық шығармада ол «мен» деп сөйлейтін лирикалық қаһарман арқылы танылады.</p>
+<p><b>Автор бейнесін анықтаудың 4 кілті:</b></p>
+<ol><li><b>Өзін таныстыруы</b> – жыраудың өз есімін атап, өзі туралы айтуы.</li><li><b>Туған жерге көзқарасы</b> – мекенді қалай сипаттайды, оған қалай тіл қатады.</li><li><b>Көңіл күйі</b> – мұң, сағыныш, мақтаныш қандай сөздерден байқалады.</li><li><b>Құндылықтары</b> – ол нені қадірлейді: ел, жер, ерлік, ар.</li></ol></div>
+<div class="card"><b class="t">Қазтуған бейнесінің қырлары</b>
+<p>• Ер, батыр, жорық жырауы<br>• Елжанды, туған жерін жанындай сүйген перзент<br>• Сезімтал, сағынышын жасырмайтын ақын<br>• Өз тегі мен ерлігіне сенімді, намысшыл тұлға</p>
+<p class="note">Оқушы әр қасиетке толғаудан дәлел-сөз табуы керек: «Мен … деп ойлаймын, себебі жырау "…" дейді».</p></div>
+</div>
+<h3>6. Өлең құрылысы</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Ұғым</th><th>Анықтамасы</th><th>Толғауда</th></tr></thead><tbody>
+<tr><td><b>Буын</b></td><td>Бір дауысты дыбыс пен оған іргелес дауыссыздардан тұратын дыбыс тобы. Буын саны – дауысты дыбыс санымен тең.</td><td>Тармақта 7–8 буын</td></tr>
+<tr><td><b>Бунақ</b></td><td>Тармақтың ырғақпен бөлінетін бөлігі (7 буын: 4+3 немесе 3+4).</td><td>Әр тармақта 2 бунақ</td></tr>
+<tr><td><b>Тармақ</b></td><td>Өлеңнің бір жолы.</td><td>Саны тұрақсыз</td></tr>
+<tr><td><b>Шумақ</b></td><td>Ұйқас пен мағына біріктіретін тармақтар тобы.</td><td>Шумаққа бөлінбей, тұтас ағынмен (тирадамен) айтылады</td></tr>
+<tr><td><b>Ұйқас</b></td><td>Тармақ соңындағы дыбыстардың үндесуі. Түрлері: қара өлең (а-а-б-а), егіз (а-а-б-б), кезекті (а-б-а-б), шұбыртпалы немесе жыр ұйқасы (бір ұйқас ұзақ жалғасады).</td><td>Жыр ұйқасы басым</td></tr>
+<tr><td><b>Өлшем</b></td><td>Тармақтағы буын саны: 7–8 буынды жыр өлшемі, 11 буынды қара өлең өлшемі.</td><td>Жыр өлшемі</td></tr>
+</tbody></table></div>
+</section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.gal{grid-template-columns:1fr}}
+.gal figure{margin:0;background:var(--soft);border-radius:16px;overflow:hidden}
+.gal svg{display:block;width:100%;aspect-ratio:4/3}
+.gal figcaption{padding:10px 12px;font-size:14px}
+.gal figcaption b{display:block}
+</style>
+<section class="sec" id="suret"><h2>Тақырыптық суреттер</h2><p class="sub">«Қызығушылықты ояту» кезеңіне арналған көрнекілік: суретті салыстырып, сезімді сипаттау</p>
+<div class="gal">
+<figure><svg viewBox="0 0 320 240"><rect width="320" height="240" fill="url(#sky)"/><circle cx="250" cy="60" r="26" fill="url(#sun)"/><path d="M0 130Q80 100 160 120T320 112V240H0Z" fill="url(#hill)"/><g class="cloud" fill="#fff" opacity=".85"><ellipse cx="60" cy="50" rx="34" ry="12"/><ellipse cx="78" cy="42" rx="20" ry="11"/></g><path d="M0 160C70 144 140 176 210 162S290 148 320 156V196C280 188 230 204 170 198S60 182 0 200Z" fill="url(#riv)"/><path class="flow" d="M0 176h320" stroke="#fff" stroke-width="2.5" opacity=".8"/><path class="flow f2" d="M0 186h320" stroke="#fff" stroke-width="2" opacity=".55"/><path d="M0 198C60 184 140 204 210 198S290 188 320 194V240H0Z" fill="url(#hill2)"/><g fill="#1d5e2f"><path d="M40 130l12-34 12 34z"/><path d="M262 120l10-28 10 28z"/></g></svg><figcaption><b>Еділ бойы</b>Жыраудың ата қонысы – кең жайлау мен мол сулы өзен.</figcaption></figure>
+<figure><svg viewBox="0 0 320 240"><rect width="320" height="240" fill="url(#sky2)"/><circle cx="70" cy="70" r="30" fill="url(#sun)"/><path d="M0 150Q120 120 320 140V240H0Z" fill="#d8a85a"/><path d="M0 180Q160 160 320 176V240H0Z" fill="#b9863d"/><g class="walk2"><g fill="#4a2c12"><use href="#camel" transform="translate(110 138)"/><use href="#camel" transform="translate(160 142)"/><use href="#camel" transform="translate(210 139)"/></g><path d="M106 150h150" stroke="#4a2c12" stroke-width="1.5"/></g><g class="birds" fill="none" stroke="#4a2c12" stroke-width="2" stroke-linecap="round"><path d="M0 0q6-6 12 0q6-6 12 0"/><path d="M26 12q5-5 10 0q5-5 10 0"/></g></svg><figcaption><b>Көш</b>Амалсыздан ата қонысын тастап, алысқа көшу.</figcaption></figure>
+<figure><svg viewBox="0 0 320 240"><rect width="320" height="240" fill="#173d5c"/><circle cx="260" cy="50" r="22" fill="#fff6cf"/><g fill="#fff"><circle class="tw" cx="40" cy="40" r="1.8"/><circle class="tw" cx="120" cy="24" r="1.8"/><circle class="tw" cx="190" cy="60" r="1.8"/><circle class="tw" cx="90" cy="80" r="1.8"/><circle class="tw" cx="220" cy="20" r="1.8"/><circle class="tw" cx="300" cy="90" r="1.8"/></g><path d="M0 180Q160 160 320 176V240H0Z" fill="#1f5b3a"/><circle class="glow" cx="160" cy="180" r="40" fill="#f3a23a" opacity=".4"/><path class="fire" d="M144 198q-2-18 16-32q-4 12 6 16q6-6 4-14q12 12 4 30z" fill="#f3c23a"/><path class="fire" d="M152 198q0-10 8-16q0 8 6 8q2 4-2 8z" fill="#fff1b0"/><g class="smoke" fill="#cfd8dc" opacity=".5"><circle cx="160" cy="150" r="5"/><circle cx="164" cy="138" r="7"/><circle cx="158" cy="124" r="8"/></g><g transform="translate(90 196)" fill="#0d2a1a"><circle cx="0" cy="-58" r="12"/><path d="M-18-44h36l8 44h-52z"/><ellipse cx="50" cy="-20" rx="12" ry="7" fill="#8a5426"/><path class="bow" d="M14-40l34 18" stroke="#6b3d1c" stroke-width="5"/></g></svg><figcaption><b>Жырау және қобыз</b>Толғау от басында, қобыз сүйемелімен айтылған.</figcaption></figure>
+<figure><svg viewBox="0 0 320 240"><rect width="320" height="240" fill="url(#sky)"/><g class="cloud c2" fill="#fff" opacity=".85"><ellipse cx="80" cy="46" rx="30" ry="11"/><ellipse cx="96" cy="38" rx="18" ry="10"/></g><path d="M0 150Q160 126 320 146V240H0Z" fill="url(#hill)"/><g class="smoke" fill="#fff" opacity=".7"><circle cx="110" cy="112" r="5"/><circle cx="114" cy="100" r="7"/><circle cx="110" cy="86" r="8"/></g><use href="#yt" transform="translate(110 170) scale(1.2)"/><use href="#yt" transform="translate(230 166) scale(.9)"/><path d="M0 190Q160 176 320 188V240H0Z" fill="url(#hill2)"/></svg><figcaption><b>Ата қоныс</b>Киіз үйлі ауыл – қимас мекеннің, елдің бейнесі.</figcaption></figure>
+</div>
+</section>
+
+<style>
+.task{border:2px solid var(--line);border-radius:18px;padding:clamp(14px,2vw,22px);margin-bottom:16px}
+.task header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}
+.tag{border-radius:99px;padding:4px 12px;font-size:13px;font-weight:700;background:var(--gold);color:#10291c}
+.task h3{margin:0;font-size:clamp(18px,2vw,22px)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+.meta span{background:var(--soft);border-radius:10px;padding:4px 10px;font-size:14px}
+</style>
+<section class="sec" id="tapsyrma"><h2>Үш тапсырма: жеке, жұптық, топтық</h2><p class="sub">Әр тапсырманың әдісі, нұсқаулығы мен дескрипторлары. Жалпы – 10 балл</p>
+
+<article class="task"><header><span class="tag">Жеке жұмыс · 7 минут</span><h3>1-тапсырма. «Әдеби детектив»</h3></header>
+<div class="meta"><span>Әдіс: «Детектив кестесі» + «ЖИ-ді тексер»</span><span>Оқу мақсаты: 7.2.3.1</span></div>
+<p><b>Нұсқаулық.</b> Толғауды «детектив көзімен» оқып, екі көркемдік құралды «айғақ» ретінде табыңыз. Әрқайсысының түрін анықтап, толғаудағы қызметін түсіндіріңіз. Соңында ЖИ ұсынған талдаумен салыстырып, оның дұрыс-бұрысын түпнұсқа мәтін арқылы тексеріңіз.</p>
+<div class="scroll"><table class="fill"><thead><tr><th>Детективтің сұрағы</th><th>Оқушының жауабы</th></tr></thead><tbody>
+<tr><td>1-айғақ: толғаудан бірінші көркемдік құралды табыңыз</td><td></td></tr><tr><td>Оның түрін анықтаңыз</td><td></td></tr><tr><td>Қолданыстағы қызметін түсіндіріңіз</td><td></td></tr><tr><td>2-айғақ: екінші көркемдік құралдың түрі мен қызметі</td><td></td></tr><tr><td>ЖИ талдауымен салыстыру: не сәйкес келді, не қате?</td><td></td></tr></tbody></table></div>
+<div class="scroll" style="margin-top:12px"><table><thead><tr><th>Критерий</th><th>Дескриптор</th><th>Балл</th></tr></thead><tbody>
+<tr><td rowspan="3">Көркемдік құралдардың қолданысын талдайды</td><td>толғаудан көркемдік құралдарды табады</td><td class="pts">1</td></tr><tr><td>түрін дұрыс анықтайды</td><td class="pts">1</td></tr><tr><td>идеяны ашудағы қызметін түсіндіреді</td><td class="pts">1</td></tr></tbody></table></div></article>
+
+<article class="task"><header><span class="tag">Жұптық жұмыс · 7 минут</span><h3>2-тапсырма. «Автор орындығы»</h3></header>
+<div class="meta"><span>Әдіс: «Ыстық орындық» (рөлдік сұхбат)</span><span>Оқу мақсаты: 7.2.2.1</span></div>
+<p><b>Нұсқаулық.</b> Жұптың бірі «автор орындығына» отырып, Қазтуған жырау рөлінде жауап береді. Екіншісі – тілші, ол төрт сұрақ қояды. Жауап толғаудағы сөзге сүйенуі керек. Содан кейін рөл ауысады. Соңында жұп автор бейнесінің «кілттерін» кестеге жазады.</p>
+<div class="scroll"><table class="fill"><thead><tr><th>Тілшінің сұрағы</th><th>«Қазтуғанның» жауабы және мәтіндік дәлел</th></tr></thead><tbody>
+<tr><td>Туған жеріңізге көзқарасыңыз қандай?</td><td></td></tr><tr><td>Көңіл күйіңіз қандай сөздерден байқалады?</td><td></td></tr><tr><td>Өзіңізді қалай таныстырасыз?</td><td></td></tr><tr><td>Сіздің қандай қасиеттеріңізді тануға болады?</td><td></td></tr></tbody></table></div>
+<div class="scroll" style="margin-top:12px"><table><thead><tr><th>Критерий</th><th>Дескриптор</th><th>Балл</th></tr></thead><tbody>
+<tr><td rowspan="3">Автор бейнесін анықтайды</td><td>автор бейнесін сипаттайды</td><td class="pts">1</td></tr><tr><td>мәтіннен дәлел келтіреді</td><td class="pts">1</td></tr><tr><td>ақынның туған жерге көзқарасын түсіндіреді</td><td class="pts">1</td></tr></tbody></table></div></article>
+
+<article class="task"><header><span class="tag">Топтық жұмыс · 8 минут</span><h3>3-тапсырма. «Креативті зертхана»</h3></header>
+<div class="meta"><span>Әдіс: «Шығармашылық шеберхана» + «Галереяны аралау»</span><span>Оқу мақсаты: 7.2.3.1, 7.2.2.1</span></div>
+<p><b>Нұсқаулық.</b> Әр топ толғаудың идеясын жаңа форматта ашады. Өнімге кемінде екі көркемдік құрал мен автор бейнесінің бір қыры енуі керек. Өнімді 1 минутта қорғайды, басқа топтар «Галереяны аралау» кезінде стикермен кері байланыс береді.</p>
+<div class="grid3">
+<div class="card"><b class="t">1-топ · Цифрлық постер</b>Толғаудың негізгі идеясын ашатын постер. <span class="note">ЖИ: Canva AI көмегімен дизайн идеясы.</span></div>
+<div class="card"><b class="t">2-топ · Хат</b>Қазтуған атынан туған жерге 80–100 сөздік хат. <span class="note">ЖИ: ChatGPT арқылы құрылымға ұсыныс.</span></div>
+<div class="card"><b class="t">3-топ · Бейнесценарий</b>Толғауға 30–45 секундтық бейнеролик сценарийі. <span class="note">ЖИ: кадрлар ретін жоспарлау.</span></div>
+</div>
+<div class="scroll" style="margin-top:12px"><table><thead><tr><th>Критерий</th><th>Дескриптор</th><th>Балл</th></tr></thead><tbody>
+<tr><td>Мазмұн</td><td>толғаудың негізгі идеясын ашады</td><td class="pts">1</td></tr><tr><td>Көркемдік</td><td>көркемдік құралдарды орынды қолданады</td><td class="pts">1</td></tr><tr><td>Талдау</td><td>автор бейнесін танытады</td><td class="pts">1</td></tr><tr><td>Таныстыру</td><td>шығармашылық өнімін қорғайды</td><td class="pts">1</td></tr></tbody></table></div></article>
+
+<div class="box"><b>Қалыптастырушы бағалау:</b> 9–10 балл – оқу мақсатына сенімді қол жеткізді; 7–8 – негізінен қол жеткізді; 5–6 – ішінара, қолдау қажет; 0–4 – қосымша түсіндіру қажет.</div>
+</section>
+
+<style>
+.an textarea{width:100%;min-height:190px;border:2px solid var(--line);border-radius:14px;padding:12px;background:var(--card);font-size:16px;line-height:1.6;resize:vertical}
+.an .ctrl{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 16px}
+.sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:14px}
+@media(max-width:700px){.sum{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sum div{background:var(--soft);border-radius:14px;padding:12px}
+.sum small{display:block;color:var(--muted);font-size:13px}
+.sum strong{font-family:Unbounded,sans-serif;font-size:clamp(18px,2.2vw,24px)}
+.rh{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#10291c;font-weight:700}
+.end{font-weight:700;color:var(--acc)}
+</style>
+<section class="sec an" id="taldagysh"><h2>Өлең құрылысын талдағыш</h2><p class="sub">Толғау үзіндісін оқулықтан көшіріп қойыңыз. Талдағыш буынды, өлшемді, ұйқасты және қайталауды көрсетеді.</p>
+<label for="poem" class="note">Мәтін (әр тармақ жеке жолда):</label>
+<textarea id="poem"></textarea>
+<div class="ctrl"><button class="btn go" id="anal">Талдау</button><button class="btn" id="sample">Үлгі мәтін</button><button class="btn" id="clear">Тазарту</button></div>
+<p class="note" style="margin-top:-6px">Терезедегі үлгі жолдарды мұғалім әдіс көрсету үшін құрастырған, олар толғаудан алынбаған. Буын дауысты дыбыстар бойынша шамамен саналады, сондықтан нәтижені оқушылармен бірге тексеріңіз.</p>
+<div id="out"></div></section>
+
+<style>
+.game{border:2px dashed var(--gold);border-radius:16px;padding:16px;margin-bottom:16px}
+.game h3{margin:0 0 6px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.row:last-of-type{border-bottom:0}
+.q{flex:1 1 100%;font-weight:600}
+.gb{min-height:44px;border:2px solid var(--acc);background:transparent;border-radius:10px;padding:6px 14px;cursor:pointer;font-weight:600}
+.ok{border-color:#1f9d55!important;background:rgba(31,157,85,.18)!important}
+.no{border-color:#d64545!important;background:rgba(214,69,69,.14)!important}
+.fb{font-size:14px;font-weight:600;flex-basis:100%}
+.score{font-weight:700;margin-top:8px}
+.match{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.match .gb{text-align:left;width:100%}
+.match .gb.sel{background:var(--gold);color:#10291c;border-color:var(--gold)}
+.match .gb.done{opacity:.55;cursor:default}
+</style>
+<section class="sec" id="oiyn"><h2>Интерактивті ойындар</h2><p class="sub">Тақтада бүкіл сыныппен немесе жеке құрылғыда ойнауға болады</p>
+<div class="game" id="g1"><h3>1. «Көркемдік құралды тап»</h3><p class="note">Анықтамаға сай терминді таңдаңыз.</p></div>
+<div class="game" id="g2"><h3>2. «Сәйкестендір»</h3><p class="note">Сол жақтан ұғымды, оң жақтан оның анықтамасын таңдаңыз.</p><div class="match"><div id="mL"></div><div id="mR"></div></div><div class="score" id="mS"></div></div>
+<div class="game" id="g3"><h3>3. «Ақиқат па, жалған ба?»</h3><p class="note">Тұжырымның дұрыс-бұрысын анықтаңыз.</p></div>
+</section>
+
+<style>
+.teams{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.team{border-radius:16px;padding:12px;color:#fff;text-align:center}
+.team input{width:100%;background:transparent;border:0;border-bottom:1px dashed rgba(255,255,255,.6);color:#fff;font-weight:700;text-align:center;font-size:16px;min-height:36px}
+.team strong{display:block;font-family:Unbounded,sans-serif;font-size:clamp(26px,4vw,40px)}
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.board .h{font-weight:700;text-align:center;font-size:14px;padding:8px 4px;background:var(--soft);border-radius:10px;display:grid;place-items:center}
+.cell{min-height:64px;border:0;border-radius:12px;background:#11693f;color:var(--gold);font-family:Unbounded,sans-serif;font-size:clamp(18px,2.4vw,26px);cursor:pointer}
+.cell:disabled{background:var(--soft);color:var(--muted);cursor:default}
+@media(max-width:560px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}.board .h{display:none}.teams{grid-template-columns:1fr}.cell::before{content:attr(data-c) " · ";font-size:12px;font-family:Montserrat}}
+.ov{position:fixed;inset:0;background:rgba(2,25,14,.72);display:grid;place-items:center;padding:16px;z-index:20}
+.ov[hidden]{display:none}
+.dlg{background:var(--card);border-radius:22px;max-width:640px;width:100%;padding:clamp(18px,3vw,30px);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.dlg .cat{color:var(--muted);font-weight:600}
+.dlg .qq{font-size:clamp(18px,2.2vw,22px);font-weight:700;margin:10px 0 14px}
+.dlg .ans{background:var(--soft);border-radius:12px;padding:12px;margin:10px 0}
+.tm{font-family:Unbounded,sans-serif;font-size:26px;color:var(--acc)}
+.dr{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+</style>
+<section class="sec" id="alan"><h2>Зияткерлік алаң – 3 топқа</h2><p class="sub">Топтар кезекпен ұяшық таңдайды. Сұраққа 30 секундта жауап береді, ұпайды мұғалім қосады. Топ атауын өзгертуге болады.</p>
+<div class="teams" id="teams"></div>
+<div class="board" id="board"></div>
+<div class="dr"><button class="btn" id="reset">Алаңды қайта бастау</button></div>
+</section>
+<div class="ov" id="ov" hidden><div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dq">
+<div class="cat" id="dc"></div><div class="qq" id="dq"></div>
+<div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="tm" id="tm">30</span><button class="btn" id="tstart">Уақытты қосу</button><button class="btn" id="show">Жауабын көрсету</button></div>
+<div class="ans" id="da" hidden></div>
+<div class="dr" id="award"></div>
+<div class="dr"><button class="btn" id="close">Жабу</button></div></div></div>
+
+<section class="sec" id="ebbk"><h2>ЕББҚ: ерекше білім беру қажеттілігі бар оқушыларды қолдау</h2><p class="sub">Тапсырмалардың оқу мақсаты өзгермейді, тек көлемі мен қолдау түрі бейімделеді</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Тапсырма</th><th>ЕББҚ оқушыға бейімдеу</th><th>Қабілеті жоғары оқушыға</th></tr></thead><tbody>
+<tr><td><b>Әдеби детектив</b></td><td>Толғаудың 6–8 жолдық үзіндісі беріледі; көркемдік құралдардың анықтамасы бар тірек-карта; бір құралды тауып, түрін таңдау (таңдау жауаптары берілген).</td><td>Үш құрал тауып, олардың бір-бірімен байланысын және ЖИ талдауындағы қатені дәлелдеу.</td></tr>
+<tr><td><b>Автор орындығы</b></td><td>Сөйлем үлгілері: «Жырау туған жерін … деп сипаттайды», «Оның көңіл күйі … , себебі …». Күшті оқушымен жұптастыру; ауызша жауап та бағаланады.</td><td>Қазтуған бейнесін басқа жыраудың (мысалы, Асан қайғы) бейнесімен салыстыру.</td></tr>
+<tr><td><b>Креативті зертхана</b></td><td>Топ ішінде нақты рөл беріледі (суретші, оқушы-диктор); дайын постер шаблоны; 3–4 сөйлемдік мәтін жеткілікті.</td><td>Топ жетекшісі, өнімді қорғаушы; сценарийге ырғақ пен дыбыс бейнесін қосу.</td></tr>
+<tr><td><b>Өлең талдағыш</b></td><td>Тек буын санау және ұйқасты сөзді табу; мұғалім немесе жұп көмегі.</td><td>Ұйқас түрін анықтап, оның толғау мазмұнына әсерін түсіндіру.</td></tr>
+</tbody></table></div>
+<div class="grid3" style="margin-top:14px">
+<div class="card"><b class="t">Көрнекілік</b>Суреттер, тірек-сызба, түрлі түсті белгілер: көркемдік құралдар – жасыл, автор бейнесі – алтын.</div>
+<div class="card"><b class="t">Аудио қолдау</b>Толғаудың аудиожазбасы немесе мұғалімнің мәнерлеп оқуы; мәтінді бірнеше рет тыңдау мүмкіндігі.</div>
+<div class="card"><b class="t">Уақыт пен бағалау</b>Қосымша 2–3 минут; жеке бағдар бойынша бағалау; әр жетістікті ауызша мадақтау.</div>
+</div></section>
+
+<style>
+.lights{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.light{flex:1 1 180px;min-height:64px;border-radius:14px;border:3px solid transparent;cursor:pointer;font-weight:700;color:#10291c;padding:10px}
+.light.on{border-color:var(--ink);transform:translateY(-2px)}
+.ticket input{width:100%;min-height:44px;border:2px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--card);font-size:16px;margin-top:6px}
+.ticket label{display:block;margin-top:10px;font-weight:600}
+</style>
+<section class="sec" id="reflexia"><h2>Рефлексия</h2><p class="sub">«Бағдаршам» және «Шығу билеті»</p>
+<div class="grid2">
+<div><h3 style="margin-top:0">«Бағдаршам»: тақырыпты қалай меңгердім?</h3>
+<div class="lights" id="lights">
+<button class="light" style="background:#5fd08a" data-m="Тамаша! Тақырыпты толық меңгердіңіз. Үйде C деңгейін таңдап көріңіз.">Жасыл – бәрін түсіндім, басқаға түсіндіре аламын</button>
+<button class="light" style="background:#f3c23a" data-m="Жақсы! Теориядағы «Көркемдік құралдар» кестесін қайталаңыз.">Сары – түсіндім, бірақ сұрағым бар</button>
+<button class="light" style="background:#f08a7a" data-m="Ештеңе етпейді! Мұғаліммен немесе жұбыңызбен «Автор бейнесінің 4 кілтін» қайталаңыз.">Қызыл – көмек керек</button></div>
+<p id="lm" class="box" hidden></p></div>
+<div class="ticket"><h3 style="margin-top:0">«Шығу билеті»</h3>
+<label>Мен анықтадым… <input></label><label>Мен түсіндім… <input></label><label>Мен өмірде қолдана аламын… <input></label>
+<p class="note">Билет осы құрылғыда ғана толтырылады, ешқайда жіберілмейді.</p></div>
+</div>
+<h3>Сабақ соңындағы талдау сұрақтары</h3>
+<div class="scroll"><table class="fill"><thead><tr><th>Рефлексия сұрағы</th><th>Оқушының жауабы</th></tr></thead><tbody>
+<tr><td>Бүгін мен қандай көркемдік құралдарды анықтадым?</td><td></td></tr><tr><td>Қазтуғанның авторлық бейнесі қалай ашылды?</td><td></td></tr><tr><td>ЖИ қолданғанда нені тексердім?</td><td></td></tr><tr><td>Туған жер туралы қандай ой түйдім?</td><td></td></tr></tbody></table></div></section>
+
+<section class="sec" id="uy"><h2>Үй тапсырмасы</h2><p class="sub">Деңгейлік тапсырма: оқушы өз деңгейін таңдайды</p>
+<div class="grid3">
+<div class="card"><b class="t">A деңгей · Білу</b>Теориядағы көркемдік құралдардың әрқайсысына толғаудан бір мысал тауып, кестеге жазу.<p class="desc">Дескриптор: кемінде 4 құралға мысал табады; түрін дұрыс атайды.</p></div>
+<div class="card"><b class="t">B деңгей · Талдау</b>Толғаудан 8 тармақ алып, өлең құрылысын талдау: буын, бунақ, ұйқас түрі, өлшем. Талдағышпен тексеру.<p class="desc">Дескриптор: буын мен бунақты анықтайды; ұйқас түрін атайды; өлшемін көрсетеді.</p></div>
+<div class="card"><b class="t">C деңгей · Шығармашылық</b>«Туған жерге тағзым» тақырыбында 100–120 сөздік ойтолғау. Кемінде екі көркемдік құрал, автордың «мен» бейнесі көрінсін.<p class="desc">Дескриптор: тақырыпты ашады; көркемдік құралдарды қолданады; ойын жүйелі жеткізеді.</p></div>
+</div>
+<div class="box"><b>Ескерту:</b> толғаудан алынатын нақты үзінділерді оқулық мәтінімен сәйкестендіріңіз. ЖИ ұсынған мәліметтер мен мысалдарды міндетті түрде түпнұсқамен тексеріңіз.</div>
+</section>
+
+</div></main>
+<footer style="color:#d3f1df;text-align:center;padding:0 16px 34px;font-size:14px">«Бабалар аманаты» байқауы · 3-кезең «Бабалар аманаты – сабақта» · Байдуллаева Ақжарқын, №152 мектеп-гимназия</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const TOOLS=[
+['Эпитет','Заттың сынын, белгісін көркемдеп айқындайтын анықтауыш сөз.','Еділдің, туған жердің сұлулығы мен байлығын көз алдыға әкеледі, оған деген сүйіспеншілікті білдіреді.'],
+['Теңеу','Бір затты екіншісіне ұқсату («-дай, -дей, -тай», «секілді», «сияқты»).','Жырау өзін, мекенін таныс бейнелермен салыстырып, суретті нақтылайды.'],
+['Метафора','Затты басқа затқа балап, ұқсату жұрнағынсыз астарлы атау.','Туған жерді қымбат қазынадай, ана құшағындай қабылдатып, ойды тереңдетеді.'],
+['Кейіптеу','Жансыз затты жанды нәрсеше сипаттау, сөйлету.','Туған мекен тірі жандай көрінеді, онымен қоштасу адаммен қоштасудай әсерлі болады.'],
+['Қайталау (анафора)','Сөзді, сөз тіркесін не тармақ басын қайталау.','Қоштасу мұңын күшейтеді, толғауға ырғақ пен әуен береді.'],
+['Қаратпа сөз','Біреуге, бір нәрсеге тікелей үн қату.','Жырау туған жерге тікелей тіл қатады, сезімінің шынайылығы мен жақындығы ашылады.'],
+['Гипербола','Заттың белгісін шамадан тыс асыра суреттеу.','Жыраудың ерлігі мен мекеннің молшылығын әсірелеп, мақтаныш сезімін күшейтеді.']];
+$('#tools').innerHTML=TOOLS.map(t=>`<tr><td><b>${t[0]}</b></td><td>${t[1]}</td><td>${t[2]}</td></tr>`).join('');
+
+/* Өлең талдағыш */
+const V='аәеоөұүыіэюяё';
+function syl(w){let n=0;const s=w.toLowerCase();for(let i=0;i<s.length;i++){const c=s[i];if(V.includes(c))n++;else if((c==='и'||c==='у')&&!(i>0&&V.includes(s[i-1])))n++}return n}
+const clean=l=>l.toLowerCase().replace(/[^a-zа-яәғқңөұүһіё\s-]/gi,' ').replace(/\s+/g,' ').trim();
+const SAMPLE='Еділ, Еділ, ей, Еділ,\nАқ толқынды кең Еділ,\nЖағаңда өскен жұртыңмын,\nҚимай кетіп барамын.\nКөшім кетті алысқа,\nКөңілім қалды өзіңде.';
+const ta=$('#poem');ta.value=SAMPLE;
+function analyse(){
+  const lines=ta.value.split('\n').map(l=>l.trim()).filter(Boolean);
+  if(!lines.length){$('#out').innerHTML='<p class="note">Мәтін енгізіңіз.</p>';return}
+  const ends=[],keys={};let letter=0;const AB='абвгғдежзик';
+  const rows=lines.map(l=>{const c=clean(l),ws=c.split(' ').filter(Boolean),last=ws[ws.length-1]||'',n=ws.reduce((s,w)=>s+syl(w),0);
+    let k=last.slice(-3);if(last.length<4)k=last.slice(-2);
+    let r=Object.keys(keys).find(x=>x===k||(x.slice(-2)===k.slice(-2)&&k.length>1));
+    if(!r){keys[k]=AB[letter++%AB.length];r=k}
+    ends.push(keys[r]);return{l,n,last,r:keys[r],ws}});
+  const avg=rows.reduce((s,r)=>s+r.n,0)/rows.length;
+  const metr=avg<=9?'Жыр өлшемі (7–8 буын)':avg<=12?'Қара өлең өлшемі (11 буын)':'Ұзақ тармақ, өлшемі аралас';
+  const sch=ends.join('-');
+  const cnt={};ends.forEach(e=>cnt[e]=(cnt[e]||0)+1);
+  const top=Math.max(...Object.values(cnt));
+  let type='Еркін ұйқас';
+  if(top>=Math.max(3,ends.length*.6))type='Жыр (шұбыртпалы) ұйқасы басым';
+  else if(ends.length>=4){const q=ends.slice(0,4).join('');const [a,b,c,d]=ends;
+    if(a===b&&b===d&&c!==a)type='Қара өлең ұйқасы (а-а-б-а)';else if(a===b&&c===d&&a!==c)type='Егіз ұйқас (а-а-б-б)';else if(a===c&&b===d&&a!==b)type='Кезекті ұйқас (а-б-а-б)';else if(a===d&&b===c&&a!==b)type='Аралас ұйқас (а-б-б-а)'}
+  const wc={};rows.forEach(r=>r.ws.forEach(w=>{if(w.length>2)wc[w]=(wc[w]||0)+1}));
+  const rep=Object.entries(wc).filter(e=>e[1]>1).sort((a,b)=>b[1]-a[1]).slice(0,6);
+  const fc={};rows.forEach(r=>{const f=r.ws[0];if(f)fc[f]=(fc[f]||0)+1});
+  const ana=Object.entries(fc).filter(e=>e[1]>1);
+  $('#out').innerHTML=`<div class="sum"><div><small>Тармақ саны</small><strong>${rows.length}</strong></div><div><small>Орташа буын</small><strong>${avg.toFixed(1)}</strong></div><div><small>Өлшемі</small><strong style="font-size:15px">${metr}</strong></div><div><small>Ұйқас схемасы</small><strong style="font-size:15px">${esc(sch)}</strong></div></div>
+  <div class="box"><b>Ұйқас түрі:</b> ${type}.<br><b>Қайталанатын сөздер:</b> ${rep.length?rep.map(e=>esc(e[0])+' ('+e[1]+')').join(', '):'жоқ'}.<br><b>Тармақ басындағы қайталау (анафора):</b> ${ana.length?ana.map(e=>esc(e[0])).join(', '):'жоқ'}.</div>
+  <div class="scroll"><table class="stack"><thead><tr><th>№</th><th>Тармақ</th><th>Буын</th><th>Соңғы сөз</th><th>Ұйқас</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><td>${i+1}</td><td>${esc(r.l)}</td><td><b>${r.n}</b></td><td class="end">${esc(r.last)}</td><td><span class="rh">${r.r}</span></td></tr>`).join('')}</tbody></table></div>`;
+}
+$('#anal').addEventListener('click',analyse);
+$('#sample').addEventListener('click',()=>{ta.value=SAMPLE;analyse()});
+$('#clear').addEventListener('click',()=>{ta.value='';$('#out').innerHTML='';ta.focus()});
+analyse();
+
+/* Ойындар */
+function mc(el,items,ok,bad){
+  el.insertAdjacentHTML('beforeend',items.map((q,i)=>`<div class="row" data-a="${esc(q[1])}"><span class="q">${i+1}. ${q[0]}</span>${q[2].map(o=>`<button class="gb" data-o="${esc(o)}">${o}</button>`).join('')}<span class="fb"></span></div>`).join('')+'<div class="score"></div>');
+  el.addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(!b)return;const r=b.closest('.row'),y=b.dataset.o===r.dataset.a;r.querySelectorAll('[data-o]').forEach(x=>x.classList.remove('ok','no'));b.classList.add(y?'ok':'no');r.querySelector('.fb').textContent=y?ok:bad;const n=el.querySelectorAll('.ok').length;el.querySelector('.score').textContent=`Дұрыс: ${n} / ${items.length}`+(n===items.length?' — Керемет!':'')});
+}
+mc($('#g1'),[
+['Затты не құбылысты басқа затқа ұқсатып, салыстыра суреттейтін құрал.','теңеу',['теңеу','эпитет','кейіптеу']],
+['Заттың сапасын, белгісін көркемдеп айқындайтын анықтауыш сөз.','эпитет',['метафора','эпитет','гипербола']],
+['Жансыз затты жанды нәрсеше сөйлету, әрекет еткізу.','кейіптеу',['кейіптеу','теңеу','қайталау']],
+['Затты екінші затқа балап, ұқсату жұрнағынсыз астарлы атау.','метафора',['эпитет','метафора','кейіптеу']],
+['Заттың белгісін шамадан тыс асыра суреттеу.','гипербола',['литота','гипербола','теңеу']],
+['Тармақ басындағы сөзді қайталап, ырғақ пен әсер күшейту.','анафора',['анафора','эпитет','теңеу']]],'Дұрыс! Енді толғаудан мысал табыңыз.','Қате, анықтаманы қайта оқыңыз.');
+mc($('#g3'),[
+['Толғау – өмір, заман, ел тағдыры туралы терең ойға құрылған жыр түрі.','Ақиқат',['Ақиқат','Жалған']],
+['Жыр өлшемі – 11 буынды өлшем.','Жалған',['Ақиқат','Жалған']],
+['Халық Қазтуғанды «Қарға бойлы Қазтуған» атаған.','Ақиқат',['Ақиқат','Жалған']],
+['Толғаудың тақырыбы – туған жермен қоштасу.','Ақиқат',['Ақиқат','Жалған']],
+['Автор бейнесі тек оқиғаның сюжеті арқылы ғана танылады.','Жалған',['Ақиқат','Жалған']],
+['Жыр ұйқасында бір ұйқас бірнеше тармаққа созыла береді.','Ақиқат',['Ақиқат','Жалған']]],'Дұрыс!','Қате, теорияны қайталаңыз.');
+
+const M=[['Буын','Бір дауысты дыбыс пен оған іргелес дауыссыздар тобы'],['Тармақ','Өлеңнің бір жолы'],['Ұйқас','Тармақ соңындағы дыбыстардың үндесуі'],['Толғау','Ел тағдыры, заман туралы ойлы жыр'],['Жырау','Хан ақылшысы, жорық жыршысы, ойшыл ақын'],['Автор бейнесі','Шығармадағы автордың ой-сезімі арқылы көрінетін тұлғасы']];
+const order=M.map((_,i)=>i).sort(()=>Math.random()-.5);
+$('#mL').innerHTML=M.map((m,i)=>`<button class="gb" data-l="${i}" style="margin-bottom:8px">${m[0]}</button>`).join('');
+$('#mR').innerHTML=order.map(i=>`<button class="gb" data-r="${i}" style="margin-bottom:8px">${M[i][1]}</button>`).join('');
+let sel=null,done=0;
+$('#g2').addEventListener('click',e=>{const l=e.target.closest('[data-l]'),r=e.target.closest('[data-r]');
+  if(l&&!l.classList.contains('done')){document.querySelectorAll('[data-l]').forEach(x=>x.classList.remove('sel'));l.classList.add('sel');sel=l;return}
+  if(r&&sel&&!r.classList.contains('done')){if(r.dataset.r===sel.dataset.l){[r,sel].forEach(x=>{x.classList.remove('sel');x.classList.add('ok','done')});done++;sel=null;$('#mS').textContent=`Табылған жұп: ${done} / ${M.length}`+(done===M.length?' — Жарайсың!':'')}else{r.classList.add('no');setTimeout(()=>r.classList.remove('no'),700)}}});
+
+/* Зияткерлік алаң */
+const CATS=['Жырау әлемі','Көркемдік құралдар','Өлең құрылысы','Автор бейнесі'];
+const Q=[
+[['Жырау кім?','Хан ақылшысы, жорық жыршысы, ел мұңын жырлаған ойшыл ақын.'],['Қазтуғанды халық қалай атаған?','«Қарға бойлы Қазтуған».'],['Қазтуғанның туып-өскен өлкесі қай өзендер аралығы?','Еділ мен Жайық аралығы.'],['Толғаудың басқа жыр түрлерінен басты ерекшелігі не?','Өмір, заман, ел тағдыры туралы терең философиялық ойға құрылады; жыраудың өз ойы тікелей айтылады.']],
+[['«Ақ толқынды» тіркесінде қандай көркемдік құрал бар?','Эпитет.'],['Теңеуді қандай жұрнақтар жасайды? Екеуін атаңыз.','-дай/-дей, -тай/-тей (сондай-ақ «секілді», «сияқты» сөздері).'],['Кейіптеу мен метафораның айырмашылығы неде?','Кейіптеу – жансызды жанды етіп суреттеу; метафора – бір затты екіншісіне астарлап балау.'],['Толғаудағы қайталаудың екі қызметін атаңыз.','Сезімді (қоштасу мұңын) күшейтеді және ырғақ, әуен береді.']],
+[['Буын саны неге тең?','Дауысты дыбыстардың санына.'],['Жыр өлшемі неше буынды?','7–8 буынды.'],['Қара өлең ұйқасының схемасын айтыңыз.','а-а-б-а.'],['Толғау неге шумаққа бөлінбейді?','Ой ағынымен тұтас (тирадамен) айтылады, тармақ саны тұрақсыз, бір ұйқас ұзақ жалғасады.']],
+[['Лирикалық шығармада автор бейнесі кім арқылы көрінеді?','«Мен» деп сөйлейтін лирикалық қаһарман арқылы.'],['Қазтуғанның көңіл күйін екі сөзбен сипаттаңыз.','Мұң мен сағыныш, сонымен бірге мақтаныш.'],['Автор бейнесін анықтаудың 4 кілтін атаңыз.','Өзін таныстыруы, туған жерге көзқарасы, көңіл күйі, құндылықтары.'],['Қазтуғанның қандай екі қасиетін толғау арқылы тануға болады? Дәлел келтіріңіз.','Мысалы: елжандылық, батырлық. Дәлел толғау мәтінінен алынады (мұғалім бағалайды).']]];
+const VAL=[10,20,30,40];
+const T=[{n:'Еділ',s:0,c:'#11693f'},{n:'Жайық',s:0,c:'#1d6fb3'},{n:'Жем',s:0,c:'#a86a12'}];
+function teams(){$('#teams').innerHTML=T.map((t,i)=>`<div class="team" style="background:${t.c}"><input aria-label="Топ атауы" data-tn="${i}" value="${esc(t.n)}"><strong>${t.s}</strong><span style="font-size:13px">ұпай</span></div>`).join('')}
+teams();
+$('#teams').addEventListener('input',e=>{const i=e.target.dataset.tn;if(i!=null)T[i].n=e.target.value});
+function board(){$('#board').innerHTML=CATS.map(c=>`<div class="h">${c}</div>`).join('')+VAL.map((v,r)=>CATS.map((c,ci)=>`<button class="cell" data-c="${c}" data-ci="${ci}" data-r="${r}">${v}</button>`).join('')).join('')}
+board();
+let cur=null,timer=null,left=30;
+const ov=$('#ov');
+function stopT(){clearInterval(timer);timer=null}
+$('#board').addEventListener('click',e=>{const b=e.target.closest('.cell');if(!b||b.disabled)return;const ci=+b.dataset.ci,r=+b.dataset.r;cur={b,v:VAL[r]};
+  $('#dc').textContent=CATS[ci]+' · '+VAL[r]+' ұпай';$('#dq').textContent=Q[ci][r][0];$('#da').textContent=Q[ci][r][1];$('#da').hidden=true;left=30;$('#tm').textContent=left;stopT();
+  $('#award').innerHTML=T.map((t,i)=>`<button class="btn go" data-aw="${i}" style="background:${t.c};border-color:${t.c}">+${VAL[r]} ${esc(t.n)}</button>`).join('')+'<button class="btn" data-aw="-1">Ешкім</button>';
+  ov.hidden=false;$('#tstart').focus()});
+$('#tstart').addEventListener('click',()=>{stopT();left=30;$('#tm').textContent=left;timer=setInterval(()=>{left--;$('#tm').textContent=left>0?left:'Уақыт бітті!';if(left<=0)stopT()},1000)});
+$('#show').addEventListener('click',()=>{$('#da').hidden=false});
+function closeD(){ov.hidden=true;stopT()}
+$('#close').addEventListener('click',closeD);
+ov.addEventListener('click',e=>{if(e.target===ov)closeD()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden)closeD()});
+$('#award').addEventListener('click',e=>{const a=e.target.closest('[data-aw]');if(!a||!cur)return;const i=+a.dataset.aw;if(i>=0)T[i].s+=cur.v;cur.b.disabled=true;cur.b.textContent='✓';teams();closeD()});
+$('#reset').addEventListener('click',()=>{T.forEach(t=>t.s=0);teams();board()});
+
+/* Рефлексия */
+$('#lights').addEventListener('click',e=>{const b=e.target.closest('.light');if(!b)return;document.querySelectorAll('.light').forEach(x=>x.classList.remove('on'));b.classList.add('on');const m=$('#lm');m.textContent=b.dataset.m;m.hidden=false});
+}
+</script>
+</body>
+</html>
