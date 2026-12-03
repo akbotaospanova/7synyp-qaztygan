@@ -1,0 +1,1 @@
+# 7synyp-qaztygan
